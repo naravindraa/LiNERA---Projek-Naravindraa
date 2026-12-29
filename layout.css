@@ -1,0 +1,27 @@
+/* Sidebar, header, area kerja, responsif */
+* { box-sizing:border-box; }
+body { margin:0; display:flex; min-height:100vh; }
+[hidden] { display:none !important; }
+#sidebar { width:248px; flex-shrink:0; height:100vh; position:sticky; top:0; overflow-y:auto; background:var(--panel); border-right:1px solid var(--garis); padding:20px 12px; }
+.utama { flex:1; min-width:0; display:flex; flex-direction:column; }
+header { display:flex; align-items:center; gap:12px; min-height:64px; padding:0 24px; border-bottom:1px solid var(--garis); }
+main { flex:1; width:100%; max-width:1280px; padding:24px; }
+footer { padding:12px 24px; border-top:1px solid var(--garis); font-size:.8rem; }
+#kerja { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+.kanan { display:grid; grid-template-columns:minmax(0,1fr); gap:20px; min-width:0; }
+#dashboard,#tentang { max-width:720px; }
+#tombolMenu { display:none; }
+@media (max-width:1050px) {
+  #sidebar { width:190px; }
+  #kerja { grid-template-columns:minmax(0,1fr); }
+  main { padding:18px; }
+}
+@media (max-width:700px) {
+  body { display:block; }
+  #sidebar { display:none; position:fixed; z-index:5; left:0; width:250px; box-shadow:0 0 0 100vmax rgba(0,0,0,.55); }
+  #sidebar.buka { display:block; }
+  #tombolMenu { display:block; }
+  header { padding:0 12px; }
+  main { padding:12px; }
+  footer { padding:12px; }
+}

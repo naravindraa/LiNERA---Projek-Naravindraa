@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINERA | Kalkulator Aljabar Linear</title>
+<link rel="stylesheet" href="gaya/tema.css">
+<link rel="stylesheet" href="gaya/layout.css">
+<link rel="stylesheet" href="gaya/komponen.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="logo"><span>[-]</span> LiNERA</div>
+  <nav>
+    <button data-menu="dashboard">Dashboard</button>
+    <button data-menu="reduksi">Reduksi Matriks</button>
+    <button data-menu="determinan">Determinan</button>
+    <button data-menu="invers">Invers Matriks</button>
+    <button data-menu="spl">Sistem Persamaan Linear</button>
+    <button data-menu="tentang">Tentang Aplikasi</button>
+  </nav>
+</aside>
+<div class="utama">
+  <header>
+    <button id="tombolMenu" aria-label="Buka atau tutup menu">☰</button>
+    <h1 id="judul">Dashboard</h1>
+  </header>
+  <main>
+    <section id="dashboard">
+      <h2>Selamat datang di LINERA</h2>
+      <p>Aplikasi untuk menghitung MEBT, Determinan, Invers, SPL yang mengatasi perhitungan manual yang rawan salah.</p>
+      <ul>
+        <li><b>Reduksi:</b> MEBT dengan Gauss-Jordan, maksimal 8 × 8.</li>
+        <li><b>Determinan:</b> eliminasi Gauss, maksimal 8 × 8.</li>
+        <li><b>Invers:</b> [A | I] dan verifikasi, maksimal 8 × 8.</li>
+        <li><b>SPL:</b> maksimal 4 persamaan dan 5 variabel.</li>
+      </ul>
+      <h3>Cara memakai</h3>
+      <ol>
+        <li>Pilih fitur di sidebar.</li>
+        <li>Masukkan ukuran, lalu isi bilangan bulat, desimal (0,5), atau pecahan (1/2).</li>
+        <li>Tekan Hitung, maka hasil beserta langkah-langkahnya bisa anda lihat.</li>
+      </ol>
+    </section>
+    <section id="kerja" hidden>
+      <div class="panel">
+        <h2 id="namaModul"></h2>
+        <div class="alat">
+          <button id="hitung" class="pokok">▶ Hitung</button>
+          <button id="contoh">Contoh</button>
+          <button id="reset">Kosongkan</button>
+        </div>
+        <div class="ukuran">
+          <label><span id="labelBaris">Baris</span> <input type="number" id="baris" min="1" step="1" inputmode="numeric"></label>
+          <label id="wadahKolom"><span id="labelKolom">Kolom</span> <input type="number" id="kolom" min="1" step="1" inputmode="numeric"></label>
+        </div>
+        <div class="gulir"><div id="input"></div></div>
+        <p id="pesan" role="alert"></p>
+      </div>
+      <div class="kanan">
+        <div class="panel">
+          <div class="kepala">
+            <h2>Hasil</h2>
+          </div>
+          <div id="hasil"></div>
+        </div>
+        <div class="panel">
+          <h2>Riwayat operasi baris</h2>
+          <div id="langkah"></div>
+        </div>
+      </div>
+    </section>
+    <section id="tentang" hidden>
+      <h2>Tentang Aplikasi</h2>
+      <p>LINERA adalah proyek akhir mata kuliah Aljabar Linear, S1 Teknik Informatika. Dibuat dengan HTML, CSS, dan JavaScript tanpa library bawaan untuk menghitung matriks.</p>
+      <p>Pemilik proyek : Rasca Nara Ravindra Y<br>NPM : 140810250097</p>
+    </section>
+  </main>
+  <footer>LINERA · Proyek-Rasca-Nara</footer>
+</div>
+<script src="program/pecahan.js"></script>
+<script src="program/matriks.js"></script>
+<script src="program/reduksi.js"></script>
+<script src="program/determinan.js"></script>
+<script src="program/invers.js"></script>
+<script src="program/spl.js"></script>
+<script src="program/tampilan.js"></script>
+</body>
+</html>
