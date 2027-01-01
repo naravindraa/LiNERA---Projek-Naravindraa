@@ -1,7 +1,7 @@
 # LINERA
 Kalkulator Aljabar Linear berbasis web: MEBT, determinan, invers, dan SPL dengan pecahan eksak serta langkah OBE.
 
-Identitas: [NAMA MAHASISWA] / [NIM MAHASISWA]
+Identitas: Rasca Nara Ravindra Y / 140810250085
 
 ## Teknologi
 HTML5, CSS3, JavaScript Vanilla. Tanpa framework, backend, database, library, `Math`, atau `BigInt`.
